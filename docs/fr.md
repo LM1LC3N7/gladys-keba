@@ -154,4 +154,6 @@ injoignable ».
 
 Le protocole est porté de **keba-kecontact** (MIT, Philipp Danner), la
 bibliothèque de l'intégration KEBA de Home Assistant. Voir
-`THIRD_PARTY_NOTICES.md`. KEBA et KeContact sont des marques de KEBA AG.
+`THIRD_PARTY_NOTICES.md`.
+
+KEBA et son logo sont des marques de KEBA Group AG. Cette intégration est non officielle, sans lien avec KEBA Group AG ni approuvée par KEBA Group AG.

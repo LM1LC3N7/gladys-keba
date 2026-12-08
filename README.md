@@ -57,3 +57,5 @@ Philipp Danner), the library of Home Assistant's KEBA integration. See
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+KEBA and its logo are trademarks of KEBA Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEBA Group AG.

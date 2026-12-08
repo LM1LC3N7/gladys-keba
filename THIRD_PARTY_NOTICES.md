@@ -38,5 +38,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-KEBA and KeContact are trademarks of KEBA AG; BMW is a trademark of BMW AG.
-This integration is not affiliated with, endorsed or sponsored by them.
+BMW is a trademark of BMW AG.
+
+KEBA and its logo are trademarks of KEBA Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEBA Group AG.
