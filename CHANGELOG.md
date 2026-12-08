@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: restored the BMW notice (BMW wallboxes built on KEBA)
+
 ## [0.1.4] - 2026-12-08
 
 ### Changed

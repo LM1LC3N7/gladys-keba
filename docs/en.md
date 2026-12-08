@@ -150,4 +150,4 @@ shows "Station unreachable".
 The protocol is ported from **keba-kecontact** (MIT, Philipp Danner), the
 library of Home Assistant's KEBA integration. See `THIRD_PARTY_NOTICES.md`.
 
-KEBA and its logo are trademarks of KEBA Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEBA Group AG.
+KEBA and its logo are trademarks of KEBA Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEBA Group AG. BMW is a trademark of its respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by BMW.

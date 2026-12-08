@@ -38,6 +38,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-BMW is a trademark of BMW AG.
-
 KEBA and its logo are trademarks of KEBA Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by KEBA Group AG.
+
+BMW is a trademark of its respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by BMW.

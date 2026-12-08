@@ -210,3 +210,4 @@ up to date at the end of every milestone.
   store, the core and the forum were checked when the batch was reserved
   (post #275). No Docker on this PC: the image was not built locally.
 - 2026-12-08 — Logo: permitted; header logo of https://www.keba.com/en (inline SVG of the header, saved as is to assets/logo.svg); https://www.keba.com/en/imprint and https://www.keba.com/en/general-terms show no clause on logos or marks (the general terms are PDFs, not read); no brand or press kit found; holder read in the imprint: KEBA Group AG (replaces the earlier "KEBA AG").
+- 2026-12-08 — BMW notice: bmw.com unreachable (curl/WebFetch time out), holder not read, so "its respective owner" is used; to fill in once the legal notice can be read.
